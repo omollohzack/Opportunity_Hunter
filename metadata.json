@@ -1,0 +1,5 @@
+{
+  "name": "Opportunity Hunter AI",
+  "description": "An AI-powered dashboard that scours Reddit for valuable opportunities like deals, freebies, and grants, then analyzes and summarizes them using Gemini.",
+  "requestFramePermissions": []
+}
